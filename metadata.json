@@ -1,0 +1,8 @@
+{
+  "name": "FISI - Questionario Squadra C",
+  "description": "Questionario conoscitivo per gli atleti di Squadra C/Osservati, con salvataggio delle risposte direttamente su Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
